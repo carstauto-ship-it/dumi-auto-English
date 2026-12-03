@@ -2,7 +2,3 @@ User-agent: *
 Allow: /
 
 Sitemap: https://dumi-auto.com/sitemap.xml
-
-# Block common bot crawlers from sensitive paths
-Disallow: /cgi-bin/
-Disallow: /tmp/
