@@ -141,3 +141,12 @@ p{margin:0 0 1em}
   .nav{display:flex!important;order:3;width:100%;overflow-x:auto;gap:20px;margin:8px 0 0!important;padding:10px 0 6px;border-top:1px solid #e8e8e8;font-size:13px;letter-spacing:.04em}
   .nav a{white-space:nowrap}
 }
+
+/* real plant photography */
+.gallery{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin:32px 0 6px}
+.gallery figure{margin:0;background:#0f1114;display:flex;flex-direction:column}
+.gallery img{display:block;width:100%;aspect-ratio:4/3;object-fit:cover}
+.gallery figcaption{font-size:12px;line-height:1.45;color:#9aa1a9;padding:10px 12px 13px;letter-spacing:.01em}
+.gallery .wide{grid-column:1/-1}
+.gallery .wide img{aspect-ratio:16/7}
+@media (max-width:760px){.gallery{grid-template-columns:repeat(2,1fr)}.gallery .wide img{aspect-ratio:16/9}}
