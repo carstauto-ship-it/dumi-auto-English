@@ -150,3 +150,9 @@ p{margin:0 0 1em}
 .gallery .wide{grid-column:1/-1}
 .gallery .wide img{aspect-ratio:16/7}
 @media (max-width:760px){.gallery{grid-template-columns:repeat(2,1fr)}.gallery .wide img{aspect-ratio:16/9}}
+
+/* AI answer pages — guides/ */
+.ai-summary{background:#f7f7f5;border-left:3px solid var(--red);padding:14px 16px;margin:0 0 22px;font-size:15.5px;color:#2b2f36}
+.spec{margin:0 0 26px}
+.spec th,.spec td{font-size:13.5px}
+.page-body h3{margin:26px 0 8px}
