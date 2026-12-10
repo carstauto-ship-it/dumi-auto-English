@@ -156,3 +156,10 @@ p{margin:0 0 1em}
 .spec{margin:0 0 26px}
 .spec th,.spec td{font-size:13.5px}
 .page-body h3{margin:26px 0 8px}
+.spec-table{width:100%;border-collapse:collapse;margin:24px 0;font-size:15px}
+.spec-table th,.spec-table td{text-align:left;vertical-align:top;padding:13px 10px;border-bottom:1px solid rgba(128,128,128,.25)}
+.spec-table th{width:26%;font-weight:500;opacity:.72}
+
+.cta-box{margin:32px 0;padding:20px 22px;border:1px solid rgba(128,128,128,.28);border-radius:6px;background:rgba(128,128,128,.06)}
+.cta-box p{margin:0 0 8px}
+.cta-box p:last-child{margin:0}
