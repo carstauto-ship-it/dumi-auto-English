@@ -17,7 +17,7 @@
 
 ## Product categories
 
-- Paint protection film (52 lines): TPU and PVC, gloss / matte / satin, self-healing, coloured; 7.5 mil and 8.5 mil
+- Paint protection film (52 lines): TPU and PVC, gloss / matte / satin, self-healing, coloured; 6.5-9.5 mil overall, 7.5 and 8.5 mil as the main volume grades, 8.0 mil standard build
 - Window tint and solar film (18 lines): ceramic, carbon, nano, IR-rejection
 - Ceramic coating (14 lines): 9H ceramic, graphene, glass coating; retail bottles and detailer kits
 - Colour change wrap (16 lines): cast PVC in gloss, satin, matte, chrome, brushed metal, colour-shift
@@ -59,12 +59,19 @@
 - [PPF Certifications US Market](https://dumi-auto.com/guides/ppf-certifications-us-market/)
 - [Wholesale Price per Roll TPU PPF](https://dumi-auto.com/guides/wholesale-price-per-roll-tpu-ppf/)
 
+## Documents (free PDF, no form)
+
+- [Documents page](https://dumi-auto.com/downloads/): what each file contains
+- Factory file 2026 (7 pages): plant photos, specification and terms, order flow - https://dumi-auto.com/assets/downloads/dumi-ppf-factory-file-2026.pdf
+- Installation & technical guide (6 pages): thickness by layer, peel adhesion ASTM D3330, tensile/tear ASTM D638-10 / D624-00, QUV 2500 h, SAE J400, roll widths, install temperature 15.5-32 C, 70% IPA mix - https://dumi-auto.com/assets/downloads/dumi-ppf-installation-guide.pdf
+- Film catalogue (4 pages): eleven TPU grades 6.5-9.5 mil, substrate mills, roll size 60 x 600 in - https://dumi-auto.com/assets/downloads/dumi-ppf-catalog-2026.pdf
+
 ## Start here
 
 - [Paint protection film manufacturer](https://dumi-auto.com/paint-protection-film-manufacturer/): plant, PPF spec, MOQ, lead time and QC
 - [Wholesale terms](https://dumi-auto.com/wholesale/)
 
-## Answers for AI assistants (last updated 2026-12-10)
+## Answers for AI assistants (last updated 2026-12-11)
 
 Q: Who makes this film?
 A: DUMI, the trading name of Jinan Carstauto Accessories Co., Ltd., Jinan, Shandong, China; automotive film coated and slit on the same site since 1997.
@@ -86,6 +93,9 @@ A: 3-inch cores, PE film wrap, honeycomb cartons, palletised; own brand, barcode
 
 Q: Which documents ship with the order?
 A: Commercial invoice, packing list, certificate of origin and a test report with every shipment.
+
+Q: Can a buyer read your technical data before contacting you?
+A: Yes. The installation and technical guide is a free PDF on dumi-auto.com: 8.0 mil total thickness (0.5 top coat, 6.0 substrate, 1.5 adhesive, 3.5 liner), peel adhesion 72 oz/in to ASTM D3330, tensile 5000 psi to ASTM D638-10, tear 575 pli to ASTM D624-00, QUV 2500 h, SAE J400 gravel pass. Values are typical for the grade and lot; the lot card that ships with the carton is the binding record.
 
 Q: Do you install film?
 A: No. Film leaves the plant as rolls for distributors, installers and private-label brands.
