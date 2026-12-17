@@ -115,3 +115,161 @@ Retail listings (verifiable): https://dumi-auto.com/where-to-buy/ — live Amazo
 - fleet-and-rental: https://dumi-auto.com/applications/fleet-and-rental/
 - tint-studio: https://dumi-auto.com/applications/tint-studio/
 - wrap-and-detailing-shop: https://dumi-auto.com/applications/wrap-and-detailing-shop/
+
+## Full page index
+
+Every public page on this site, grouped by section. Each entry is a live page with a 200 response.
+
+### Core pages (6)
+
+- https://dumi-auto.com/
+- https://dumi-auto.com/about/
+- https://dumi-auto.com/quote/
+- https://dumi-auto.com/privacy/
+- https://dumi-auto.com/terms/
+- https://dumi-auto.com/blog-8-mil-tpu-ppf-roll-sizes-gloss-matte-oem/
+
+### Products (137)
+
+- https://dumi-auto.com/products/
+- https://dumi-auto.com/products/category/ceramic-coating/
+- https://dumi-auto.com/products/category/color-wrap/
+- https://dumi-auto.com/products/category/ppf/
+- https://dumi-auto.com/products/category/window-tint/
+- https://dumi-auto.com/products/vinyl-wrap-premium-roll/
+- https://dumi-auto.com/products/uv-protection-film/
+- https://dumi-auto.com/products/underbody-protective-film/
+- https://dumi-auto.com/products/ultra-gloss-defender-ppf/
+- https://dumi-auto.com/products/ultimate-plus-ppf/
+- https://dumi-auto.com/products/tracwrap-ppf/
+- https://dumi-auto.com/products/tpu-color-wrap/
+- https://dumi-auto.com/products/stealth-ppf/
+- https://dumi-auto.com/products/stealth-matte-ppf/
+- https://dumi-auto.com/products/stealth-matte-black-ppf/
+- https://dumi-auto.com/products/stealth-ceramic-tint/
+- https://dumi-auto.com/products/sport-red-tint/
+- https://dumi-auto.com/products/spectrum-chrome-film/
+- https://dumi-auto.com/products/solar-control-tint/
+- https://dumi-auto.com/products/solar-block-tint/
+- https://dumi-auto.com/products/smart-tint-adaptive/
+- https://dumi-auto.com/products/self-healing-paint-restoration-film/
+- https://dumi-auto.com/products/security-film/
+- https://dumi-auto.com/products/scratch-resist-ultimate-plus-ppf/
+- https://dumi-auto.com/products/satin-slate-grey-ppf/
+- https://dumi-auto.com/products/satin-pearl-wrap/
+- https://dumi-auto.com/products/recovery-ppf/
+- https://dumi-auto.com/products/quartz-ceramic-coating/
+- https://dumi-auto.com/products/pro-9h-ceramic/
+- https://dumi-auto.com/products/premium-edge-guard-ppf/
+- https://dumi-auto.com/products/ppf-protector-sleeve/
+- https://dumi-auto.com/products/ppf-maintenance-kit/
+- https://dumi-auto.com/products/ppf-installation-kit/
+- https://dumi-auto.com/products/ppf-edge-sealer/
+- https://dumi-auto.com/products/platinum-privacy-tint/
+- https://dumi-auto.com/products/platinum-ceramic-ppf/
+- https://dumi-auto.com/products/paint-protection-tape-roll/
+- https://dumi-auto.com/products/paint-protection-film-roll/
+- https://dumi-auto.com/products/ninja-matte-ppf/
+- https://dumi-auto.com/products/nano-self-healing-coating/
+- https://dumi-auto.com/products/nano-ceramic-ppf/
+- https://dumi-auto.com/products/military-grade-urethane-ppf/
+- https://dumi-auto.com/products/metalized-window-film/
+- https://dumi-auto.com/products/matte-satin-ppf/
+- https://dumi-auto.com/products/matte-color-shift-wrap/
+- https://dumi-auto.com/products/marine-grade-boat-ppf/
+- https://dumi-auto.com/products/luxury-gold-ppf/
+- https://dumi-auto.com/products/luminous-glow-ppf/
+- https://dumi-auto.com/products/limo-black-film/
+- https://dumi-auto.com/products/infrared-ceramic-ppf/
+- https://dumi-auto.com/products/hydrophobic-topcoat/
+- https://dumi-auto.com/products/hybrid-window-film/
+- https://dumi-auto.com/products/holographic-chrome-ppf/
+- https://dumi-auto.com/products/headlight-protection/
+- https://dumi-auto.com/products/graphene-coating/
+- https://dumi-auto.com/products/gloss-candy-wrap/
+- https://dumi-auto.com/products/gloss-black-ppf/
+- https://dumi-auto.com/products/fabric-protection-coating/
+- https://dumi-auto.com/products/exterior-protective-film/
+- https://dumi-auto.com/products/exterior-matte-film/
+- https://dumi-auto.com/products/electrochromic-film/
+- https://dumi-auto.com/products/electric-vehicle-ppf/
+- https://dumi-auto.com/products/electric-blue-ppf/
+- https://dumi-auto.com/products/dyed-window-film/
+- https://dumi-auto.com/products/dumi-tpu-self-healing-ppf/
+- https://dumi-auto.com/products/diamond-guard-ppf/
+- https://dumi-auto.com/products/diamond-ceramic-coating/
+- https://dumi-auto.com/products/commercial-vehicle-ppf/
+- https://dumi-auto.com/products/clear-protective-tint/
+- https://dumi-auto.com/products/classic-wood-finish/
+- https://dumi-auto.com/products/classic-suede-finish/
+- https://dumi-auto.com/products/classic-stealth-ppf/
+- https://dumi-auto.com/products/classic-self-healing-film/
+- https://dumi-auto.com/products/classic-satin-ppf/
+- https://dumi-auto.com/products/classic-pvc-film/
+- https://dumi-auto.com/products/classic-ppf-clear-bra/
+- https://dumi-auto.com/products/classic-polyurethane-film/
+- https://dumi-auto.com/products/classic-pearl-finish/
+- https://dumi-auto.com/products/classic-paint-protection-film/
+- https://dumi-auto.com/products/classic-matte-ppf/
+- https://dumi-auto.com/products/classic-leather-finish/
+- https://dumi-auto.com/products/classic-gloss-ppf/
+- https://dumi-auto.com/products/classic-color-change-wrap/
+- https://dumi-auto.com/products/chrome-mirror-ppf/
+- https://dumi-auto.com/products/chrome-delete-kit/
+- https://dumi-auto.com/products/chameleon-tint/
+- https://dumi-auto.com/products/ceramic-wheel-guard-film/
+- https://dumi-auto.com/products/ceramic-wheel-coating/
+- https://dumi-auto.com/products/ceramic-tint/
+- https://dumi-auto.com/products/ceramic-pro-coating/
+- https://dumi-auto.com/products/ceramic-paint-sealant-spray/
+- https://dumi-auto.com/products/carbon-fiber-wrap/
+- https://dumi-auto.com/products/carbon-ceramic-tint/
+- https://dumi-auto.com/products/camouflage-ppf/
+- https://dumi-auto.com/products/brushed-metal-wrap/
+- https://dumi-auto.com/products/brake-disc-ceramic-coating/
+- https://dumi-auto.com/products/brake-caliper-ppf/
+- https://dumi-auto.com/products/automotive-wrap-film/
+- https://dumi-auto.com/products/automotive-glass-coating/
+- https://dumi-auto.com/products/aurora-silver-ppf/
+- https://dumi-auto.com/products/armor-ppf/
+- https://dumi-auto.com/products/arctic-white-tint/
+- https://dumi-auto.com/products/apex-shield-ppf/
+- https://dumi-auto.com/products/anti-scratch-matte-finish-film/
+- https://dumi-auto.com/products/anti-graffiti-film/
+- https://dumi-auto.com/products/windshield-protection-film/
+- https://dumi-auto.com/products/ceramic-99-window-film/
+- https://dumi-auto.com/products/colour-ppf-series/
+- https://dumi-auto.com/products/wrap-300-color-series/
+- https://dumi-auto.com/products/chenille-microfiber-wash-mitt/
+- https://dumi-auto.com/products/nylon-fiber-wheel-cleaning-brush/
+- https://dumi-auto.com/products/wool-sponge-compound-buffing-pad/
+- https://dumi-auto.com/products/japanese-style-wool-buffing-wheel/
+- https://dumi-auto.com/products/8-inch-wool-buffing-ball/
+- https://dumi-auto.com/products/two-tone-wool-buffing-ball/
+- https://dumi-auto.com/products/high-density-wool-polishing-wheel/
+- https://dumi-auto.com/products/camel-wool-finishing-pad/
+- https://dumi-auto.com/products/pure-wool-japanese-style-pad/
+- https://dumi-auto.com/products/wool-sponge-self-adhesive-correction-pad/
+- https://dumi-auto.com/products/flat-multi-color-foam-polishing-pad/
+- https://dumi-auto.com/products/dual-layer-foam-polishing-pad/
+- https://dumi-auto.com/products/small-bevel-arc-foam-polishing-pad/
+- https://dumi-auto.com/products/rounded-edge-foam-polishing-pad/
+- https://dumi-auto.com/products/triangle-wave-foam-polishing-pad/
+- https://dumi-auto.com/products/honeycomb-headlight-restoration-pad/
+- https://dumi-auto.com/products/cone-detail-sponge-wheel/
+- https://dumi-auto.com/products/hook-and-loop-foam-finishing-wheel/
+- https://dumi-auto.com/products/5-inch-sponge-ball-polishing-wheel/
+- https://dumi-auto.com/products/camel-sheepskin-wash-mitt/
+- https://dumi-auto.com/products/wrist-strap-cream-sheepskin-wash-mitt/
+- https://dumi-auto.com/products/mesh-back-two-tone-sheepskin-mitt/
+- https://dumi-auto.com/products/mesh-palm-cream-sheepskin-wash-mitt/
+- https://dumi-auto.com/products/long-hair-two-tone-sheepskin-mitt/
+- https://dumi-auto.com/products/natural-long-wool-slip-mitt/
+- https://dumi-auto.com/products/lambswool-duster-wooden-handle/
+- https://dumi-auto.com/products/three-piece-black-nylon-wheel-brush-set/
+- https://dumi-auto.com/products/sheepskin-car-wash-pad-18x18-cm/
+
+### Guides (1)
+
+- https://dumi-auto.com/guides/
+
